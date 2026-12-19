@@ -5,6 +5,6 @@ export const asset = (path = '') => {
 };
 
 export const absoluteUrl = (path = '') => {
-  const base = 'https://zideer.github.io/joye-g2s2/';
+  const base = 'https://zideer.github.io/joye-h1s1/';
   return `${base}${String(path).replace(/^\/+/, '')}`;
 };
